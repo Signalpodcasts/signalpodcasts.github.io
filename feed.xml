@@ -13,6 +13,14 @@
 <itunes:explicit>no</itunes:explicit>
 <itunes:type>episodic</itunes:type>
 <item>
+<title>December 9: iOS 27.3 Brings ChatGPT to HomeView</title>
+<description>iOS 27.3 brings ChatGPT and Claude to the HomeView, the iPhone Duo outsells Samsung&#x27;s foldables combined, and the Game Awards are tomorrow night.</description>
+<pubDate>Thu, 10 Dec 2026 01:07:12 +0000</pubDate>
+<enclosure url="https://signalpodcasts.github.io/audio/december-9-ios-27-3-homeview-chatgpt-2026-12-10.mp3" type="audio/mpeg"/>
+<guid isPermaLink="false">signal-december-9-ios-27-3-homeview-chatgpt-2026-12-10</guid>
+<itunes:duration>25:45</itunes:duration>
+<itunes:explicit>no</itunes:explicit>
+</item><item>
 <title>December 8: The DoorDash Breach Hit 274 Million Inboxes</title>
 <description>DoorDash&#x27;s AI-powered breach exposed 274 million email addresses, Nvidia misses its SEC filing deadline, YouTube cracks down on AI music, and Fortnite nerfs Infinite invasions.</description>
 <pubDate>Wed, 09 Dec 2026 01:03:09 +0000</pubDate>
@@ -323,14 +331,6 @@
 <enclosure url="https://signalpodcasts.github.io/audio/october-21-launch-day-eve-2026-10-22.mp3" type="audio/mpeg"/>
 <guid isPermaLink="false">signal-october-21-launch-day-eve-2026-10-22</guid>
 <itunes:duration>26:26</itunes:duration>
-<itunes:explicit>no</itunes:explicit>
-</item><item>
-<title>October 20: The Fold Gets Its Report Card</title>
-<description>The iPhone Duo review embargo finally lifts — a nearly invisible crease, a wrinkling soft screen, and no Face ID. Plus: the alleged OpenAI spy held without bail, Amazon funds twelve nuclear reactors, and Nintendo&#x27;s Switch 2 revision keeps the same old screen.</description>
-<pubDate>Wed, 21 Oct 2026 01:24:17 +0000</pubDate>
-<enclosure url="https://signalpodcasts.github.io/audio/october-20-the-fold-gets-its-report-card-2026-10-21.mp3" type="audio/mpeg"/>
-<guid isPermaLink="false">signal-october-20-the-fold-gets-its-report-card-2026-10-21</guid>
-<itunes:duration>27:44</itunes:duration>
 <itunes:explicit>no</itunes:explicit>
 </item>
 </channel>
