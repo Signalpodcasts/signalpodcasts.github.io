@@ -13,6 +13,14 @@
 <itunes:explicit>no</itunes:explicit>
 <itunes:type>episodic</itunes:type>
 <item>
+<title>December 10: Apple Takes the PC Crown and the Game Awards Are Tonight</title>
+<description>Apple is now the number one PC maker in America, its leaders are fighting over AI agents, and the Game Awards are tonight.</description>
+<pubDate>Fri, 11 Dec 2026 01:08:53 +0000</pubDate>
+<enclosure url="https://signalpodcasts.github.io/audio/december-10-apple-pc-crown-game-awards-2026-12-11.mp3" type="audio/mpeg"/>
+<guid isPermaLink="false">signal-december-10-apple-pc-crown-game-awards-2026-12-11</guid>
+<itunes:duration>33:18</itunes:duration>
+<itunes:explicit>no</itunes:explicit>
+</item><item>
 <title>December 9: iOS 27.3 Brings ChatGPT to HomeView</title>
 <description>iOS 27.3 brings ChatGPT and Claude to the HomeView, the iPhone Duo outsells Samsung&#x27;s foldables combined, and the Game Awards are tomorrow night.</description>
 <pubDate>Thu, 10 Dec 2026 01:07:12 +0000</pubDate>
@@ -323,14 +331,6 @@
 <enclosure url="https://signalpodcasts.github.io/audio/october-22-tesla-bets-the-farm-2026-10-23.mp3" type="audio/mpeg"/>
 <guid isPermaLink="false">signal-october-22-tesla-bets-the-farm-2026-10-23</guid>
 <itunes:duration>26:29</itunes:duration>
-<itunes:explicit>no</itunes:explicit>
-</item><item>
-<title>October 21: Launch Day Eve</title>
-<description>iPhone Duo launch day is Friday and Apple just confirmed limited walk-in stock. Plus: Musk explores a three trillion dollar Tesla-SpaceX merger, Anthropic&#x27;s eighty billion dollar paper loss, and the first touchscreen MacBook Pro.</description>
-<pubDate>Thu, 22 Oct 2026 01:34:01 +0000</pubDate>
-<enclosure url="https://signalpodcasts.github.io/audio/october-21-launch-day-eve-2026-10-22.mp3" type="audio/mpeg"/>
-<guid isPermaLink="false">signal-october-21-launch-day-eve-2026-10-22</guid>
-<itunes:duration>26:26</itunes:duration>
 <itunes:explicit>no</itunes:explicit>
 </item>
 </channel>
