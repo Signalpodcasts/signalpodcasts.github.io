@@ -13,6 +13,14 @@
 <itunes:explicit>no</itunes:explicit>
 <itunes:type>episodic</itunes:type>
 <item>
+<title>December 14: Siri Gets Superpowers and a Daily Limit</title>
+<description>iOS 27.3 gives Siri real powers and a daily meter, every AI company grabs for your home screen, and Fortnite stacks December 17 with Doomsday Island and Winterfest.</description>
+<pubDate>Tue, 15 Dec 2026 01:06:05 +0000</pubDate>
+<enclosure url="https://signalpodcasts.github.io/audio/december-14-siri-superpowers-daily-limit-2026-12-15.mp3" type="audio/mpeg"/>
+<guid isPermaLink="false">signal-december-14-siri-superpowers-daily-limit-2026-12-15</guid>
+<itunes:duration>28:57</itunes:duration>
+<itunes:explicit>no</itunes:explicit>
+</item><item>
 <title>December 13: Apple Changes Everything in 2027</title>
 <description>Apple&#x27;s reported 2027 anniversary roadmap, Path of Exile 2 goes free, The Duskbloods gets a date, and Nano Banana 3 edits images by description.</description>
 <pubDate>Mon, 14 Dec 2026 01:06:23 +0000</pubDate>
@@ -323,14 +331,6 @@
 <enclosure url="https://signalpodcasts.github.io/audio/october-26-ipad-mini-oled-2026-10-27.mp3" type="audio/mpeg"/>
 <guid isPermaLink="false">signal-october-26-ipad-mini-oled-2026-10-27</guid>
 <itunes:duration>24:17</itunes:duration>
-<itunes:explicit>no</itunes:explicit>
-</item><item>
-<title>October 25: The Touchscreen Mac Is Real</title>
-<description>Apple finally puts a touchscreen on the Mac — the OLED MacBook Pro lands Wednesday. Plus: OpenAI&#x27;s benchmark scandal, Meta&#x27;s spending wall, and Xbox selling cloud gaming by the hour.</description>
-<pubDate>Mon, 26 Oct 2026 01:08:53 +0000</pubDate>
-<enclosure url="https://signalpodcasts.github.io/audio/october-25-touchscreen-macbook-pro-2026-10-26.mp3" type="audio/mpeg"/>
-<guid isPermaLink="false">signal-october-25-touchscreen-macbook-pro-2026-10-26</guid>
-<itunes:duration>25:54</itunes:duration>
 <itunes:explicit>no</itunes:explicit>
 </item>
 </channel>
