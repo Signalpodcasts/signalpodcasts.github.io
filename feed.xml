@@ -13,6 +13,14 @@
 <itunes:explicit>no</itunes:explicit>
 <itunes:type>episodic</itunes:type>
 <item>
+<title>December 15: The Agents Clock In</title>
+<description>Google&#x27;s free Gemini agent lands in Canada, Anthropic&#x27;s 43,000 agents outnumber its staff, Apple sells app seats by the hundred, and Winterfest gets its patch list.</description>
+<pubDate>Wed, 16 Dec 2026 01:06:51 +0000</pubDate>
+<enclosure url="https://signalpodcasts.github.io/audio/december-15-the-agents-clock-in-2026-12-16.mp3" type="audio/mpeg"/>
+<guid isPermaLink="false">signal-december-15-the-agents-clock-in-2026-12-16</guid>
+<itunes:duration>35:04</itunes:duration>
+<itunes:explicit>no</itunes:explicit>
+</item><item>
 <title>December 14: Siri Gets Superpowers and a Daily Limit</title>
 <description>iOS 27.3 gives Siri real powers and a daily meter, every AI company grabs for your home screen, and Fortnite stacks December 17 with Doomsday Island and Winterfest.</description>
 <pubDate>Tue, 15 Dec 2026 01:06:05 +0000</pubDate>
@@ -323,14 +331,6 @@
 <enclosure url="https://signalpodcasts.github.io/audio/october-27-m6-macbook-pro-2026-10-28.mp3" type="audio/mpeg"/>
 <guid isPermaLink="false">signal-october-27-m6-macbook-pro-2026-10-28</guid>
 <itunes:duration>22:30</itunes:duration>
-<itunes:explicit>no</itunes:explicit>
-</item><item>
-<title>October 26: The iPad Mini Goes OLED</title>
-<description>Apple finally puts an OLED screen on the iPad mini — and charges 99 for it. Plus: Siri AI learns five new languages, and OpenAI&#x27;s GPT-6.1 Terra brings cheap computer use to GitHub Copilot.</description>
-<pubDate>Tue, 27 Oct 2026 01:12:02 +0000</pubDate>
-<enclosure url="https://signalpodcasts.github.io/audio/october-26-ipad-mini-oled-2026-10-27.mp3" type="audio/mpeg"/>
-<guid isPermaLink="false">signal-october-26-ipad-mini-oled-2026-10-27</guid>
-<itunes:duration>24:17</itunes:duration>
 <itunes:explicit>no</itunes:explicit>
 </item>
 </channel>
