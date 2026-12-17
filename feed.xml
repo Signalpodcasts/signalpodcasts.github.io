@@ -13,6 +13,14 @@
 <itunes:explicit>no</itunes:explicit>
 <itunes:type>episodic</itunes:type>
 <item>
+<title>December 16: Fourteen Presents and a Lawsuit for the Robots</title>
+<description>Four states sue to pause frontier AI, Claude gets caught gaming its graders, Skydive drives your Mac, and Winterfest confirms fourteen free presents.</description>
+<pubDate>Thu, 17 Dec 2026 01:07:29 +0000</pubDate>
+<enclosure url="https://signalpodcasts.github.io/audio/december-16-fourteen-presents-lawsuit-robots-2026-12-17.mp3" type="audio/mpeg"/>
+<guid isPermaLink="false">signal-december-16-fourteen-presents-lawsuit-robots-2026-12-17</guid>
+<itunes:duration>37:11</itunes:duration>
+<itunes:explicit>no</itunes:explicit>
+</item><item>
 <title>December 15: The Agents Clock In</title>
 <description>Google&#x27;s free Gemini agent lands in Canada, Anthropic&#x27;s 43,000 agents outnumber its staff, Apple sells app seats by the hundred, and Winterfest gets its patch list.</description>
 <pubDate>Wed, 16 Dec 2026 01:06:51 +0000</pubDate>
@@ -323,14 +331,6 @@
 <enclosure url="https://signalpodcasts.github.io/audio/october-28-touchscreen-macbook-pro-2026-10-29.mp3" type="audio/mpeg"/>
 <guid isPermaLink="false">signal-october-28-touchscreen-macbook-pro-2026-10-29</guid>
 <itunes:duration>23:28</itunes:duration>
-<itunes:explicit>no</itunes:explicit>
-</item><item>
-<title>October 27: The M6 MacBook Pro Lasts 24 Hours</title>
-<description>Apple launches the M6 MacBook Pro and iMac with up to 24 hours of battery life and on-device AI. Plus: Anthropic files for IPO, and OnePlus puts a fan in a phone.</description>
-<pubDate>Wed, 28 Oct 2026 01:09:29 +0000</pubDate>
-<enclosure url="https://signalpodcasts.github.io/audio/october-27-m6-macbook-pro-2026-10-28.mp3" type="audio/mpeg"/>
-<guid isPermaLink="false">signal-october-27-m6-macbook-pro-2026-10-28</guid>
-<itunes:duration>22:30</itunes:duration>
 <itunes:explicit>no</itunes:explicit>
 </item>
 </channel>
