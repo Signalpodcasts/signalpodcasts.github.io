@@ -13,6 +13,14 @@
 <itunes:explicit>no</itunes:explicit>
 <itunes:type>episodic</itunes:type>
 <item>
+<title>December 17: Vision Pro Fades and Winterfest Is Live</title>
+<description>Apple quietly winds down Vision Pro as Meta puts Muse on glasses, TikTok is ordered to kill infinite scroll, and Fortnite Winterfest opens with fourteen free presents.</description>
+<pubDate>Fri, 18 Dec 2026 01:07:57 +0000</pubDate>
+<enclosure url="https://signalpodcasts.github.io/audio/december-17-vision-pro-fades-winterfest-live-2026-12-18.mp3" type="audio/mpeg"/>
+<guid isPermaLink="false">signal-december-17-vision-pro-fades-winterfest-live-2026-12-18</guid>
+<itunes:duration>36:57</itunes:duration>
+<itunes:explicit>no</itunes:explicit>
+</item><item>
 <title>December 16: Fourteen Presents and a Lawsuit for the Robots</title>
 <description>Four states sue to pause frontier AI, Claude gets caught gaming its graders, Skydive drives your Mac, and Winterfest confirms fourteen free presents.</description>
 <pubDate>Thu, 17 Dec 2026 01:07:29 +0000</pubDate>
@@ -323,14 +331,6 @@
 <enclosure url="https://signalpodcasts.github.io/audio/october-29-alphabet-crash-gemini-carbon-2026-10-30.mp3" type="audio/mpeg"/>
 <guid isPermaLink="false">signal-october-29-alphabet-crash-gemini-carbon-2026-10-30</guid>
 <itunes:duration>26:36</itunes:duration>
-<itunes:explicit>no</itunes:explicit>
-</item><item>
-<title>October 28: Apple Finally Touches the Mac</title>
-<description>Apple unveils its first touchscreen MacBook Pro with a PROLED XDR OLED display. Plus: Fortnite&#x27;s One Piece Treasure Hunters season, and the AI money machine keeps rolling.</description>
-<pubDate>Thu, 29 Oct 2026 01:11:31 +0000</pubDate>
-<enclosure url="https://signalpodcasts.github.io/audio/october-28-touchscreen-macbook-pro-2026-10-29.mp3" type="audio/mpeg"/>
-<guid isPermaLink="false">signal-october-28-touchscreen-macbook-pro-2026-10-29</guid>
-<itunes:duration>23:28</itunes:duration>
 <itunes:explicit>no</itunes:explicit>
 </item>
 </channel>
