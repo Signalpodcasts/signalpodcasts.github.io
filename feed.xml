@@ -13,6 +13,14 @@
 <itunes:explicit>no</itunes:explicit>
 <itunes:type>episodic</itunes:type>
 <item>
+<title>December 19: Claude Pulls Up the Ladder</title>
+<description>Anthropic fences Claude off from A I research, Open A I researchers miss half their agent&#x27;s decisions, Apple hires for next-gen Siri agents, and Winterfest double XP is live.</description>
+<pubDate>Sun, 20 Dec 2026 01:06:23 +0000</pubDate>
+<enclosure url="https://signalpodcasts.github.io/audio/december-19-claude-pulls-up-the-ladder-2026-12-20.mp3" type="audio/mpeg"/>
+<guid isPermaLink="false">signal-december-19-claude-pulls-up-the-ladder-2026-12-20</guid>
+<itunes:duration>31:45</itunes:duration>
+<itunes:explicit>no</itunes:explicit>
+</item><item>
 <title>December 18: Type an App, Ship an App</title>
 <description>Lovable builds native apps from a prompt, ChatGPT&#x27;s Dot lands on Apple Watch, Gemini Helium replaces Hydrogen, and Zelda movie footage is coming Tuesday.</description>
 <pubDate>Sat, 19 Dec 2026 01:07:42 +0000</pubDate>
@@ -323,14 +331,6 @@
 <enclosure url="https://signalpodcasts.github.io/audio/october-31-apple-intelligence-china-2026-11-01.mp3" type="audio/mpeg"/>
 <guid isPermaLink="false">signal-october-31-apple-intelligence-china-2026-11-01</guid>
 <itunes:duration>33:50</itunes:duration>
-<itunes:explicit>no</itunes:explicit>
-</item><item>
-<title>October 30: One Week With the iPhone Duo</title>
-<description>Apple&#x27;s foldable gets its week-one report card: the crease, the cameras, the cracked screens. Plus: Anthropic&#x27;s IPO numbers, Sam Altman&#x27;s RAM war, and Fortnite&#x27;s pirate season trailer.</description>
-<pubDate>Sat, 31 Oct 2026 01:19:43 +0000</pubDate>
-<enclosure url="https://signalpodcasts.github.io/audio/october-30-iphone-duo-week-one-2026-10-31.mp3" type="audio/mpeg"/>
-<guid isPermaLink="false">signal-october-30-iphone-duo-week-one-2026-10-31</guid>
-<itunes:duration>28:11</itunes:duration>
 <itunes:explicit>no</itunes:explicit>
 </item>
 </channel>
