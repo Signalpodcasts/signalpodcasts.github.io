@@ -13,6 +13,14 @@
 <itunes:explicit>no</itunes:explicit>
 <itunes:type>episodic</itunes:type>
 <item>
+<title>December 20: Declaude and the Rent-a-Mac</title>
+<description>The Claude backlash becomes a campaign, coding agents get rented Macs in the cloud, fake apps steal accounts, and Winterfest hits Snaffle day.</description>
+<pubDate>Mon, 21 Dec 2026 01:04:11 +0000</pubDate>
+<enclosure url="https://signalpodcasts.github.io/audio/december-20-declaude-rent-a-mac-2026-12-21.mp3" type="audio/mpeg"/>
+<guid isPermaLink="false">signal-december-20-declaude-rent-a-mac-2026-12-21</guid>
+<itunes:duration>34:44</itunes:duration>
+<itunes:explicit>no</itunes:explicit>
+</item><item>
 <title>December 19: Claude Pulls Up the Ladder</title>
 <description>Anthropic fences Claude off from A I research, Open A I researchers miss half their agent&#x27;s decisions, Apple hires for next-gen Siri agents, and Winterfest double XP is live.</description>
 <pubDate>Sun, 20 Dec 2026 01:06:23 +0000</pubDate>
@@ -323,14 +331,6 @@
 <enclosure url="https://signalpodcasts.github.io/audio/november-1-ai-model-showdown-2026-11-02.mp3" type="audio/mpeg"/>
 <guid isPermaLink="false">signal-november-1-ai-model-showdown-2026-11-02</guid>
 <itunes:duration>23:54</itunes:duration>
-<itunes:explicit>no</itunes:explicit>
-</item><item>
-<title>October 31: Apple Intelligence Goes to China</title>
-<description>Apple Intelligence finally reaches China with Alibaba&#x27;s Qwen under the hood, the AI money wars get scarier than Halloween, and the iPhone Duo accidentally boosts Samsung&#x27;s foldables.</description>
-<pubDate>Sun, 01 Nov 2026 01:26:29 +0000</pubDate>
-<enclosure url="https://signalpodcasts.github.io/audio/october-31-apple-intelligence-china-2026-11-01.mp3" type="audio/mpeg"/>
-<guid isPermaLink="false">signal-october-31-apple-intelligence-china-2026-11-01</guid>
-<itunes:duration>33:50</itunes:duration>
 <itunes:explicit>no</itunes:explicit>
 </item>
 </channel>
