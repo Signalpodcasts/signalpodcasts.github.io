@@ -13,6 +13,14 @@
 <itunes:explicit>no</itunes:explicit>
 <itunes:type>episodic</itunes:type>
 <item>
+<title>December 22: Xbox Locked Out, Zelda Lives, and Your Agent Has Friends</title>
+<description>Xbox sign-in dies for six hours, Nintendo shows live-action Hyrule, Apple rushes an emergency patch, and Muse Network lets agents talk to each other.</description>
+<pubDate>Wed, 23 Dec 2026 01:09:04 +0000</pubDate>
+<enclosure url="https://signalpodcasts.github.io/audio/december-22-xbox-locked-out-2026-12-23.mp3" type="audio/mpeg"/>
+<guid isPermaLink="false">signal-december-22-xbox-locked-out-2026-12-23</guid>
+<itunes:duration>36:02</itunes:duration>
+<itunes:explicit>no</itunes:explicit>
+</item><item>
 <title>December 21: Two Games in Two Weeks</title>
 <description>OpenAI&#x27;s GPT-Ada built two playable games in two weeks while Epic bans training AI on Fortnite, Claude Opus 5.6 launches at the same price, and Snaffle day arrives in Winterfest.</description>
 <pubDate>Tue, 22 Dec 2026 01:06:55 +0000</pubDate>
@@ -323,14 +331,6 @@
 <enclosure url="https://signalpodcasts.github.io/audio/november-3-iphone-duo-shortage-2026-11-04.mp3" type="audio/mpeg"/>
 <guid isPermaLink="false">signal-november-3-iphone-duo-shortage-2026-11-04</guid>
 <itunes:duration>27:06</itunes:duration>
-<itunes:explicit>no</itunes:explicit>
-</item><item>
-<title>November 2: Apple&#x27;s Record Quarter</title>
-<description>Apple reports a record 14.5B quarter in Ternus&#x27;s first earnings call, Fortnite&#x27;s Pirate Shop breaks the Item Shop, and the AI labs circle for launch week.</description>
-<pubDate>Tue, 03 Nov 2026 02:18:29 +0000</pubDate>
-<enclosure url="https://signalpodcasts.github.io/audio/november-2-apple-record-quarter-2026-11-03.mp3" type="audio/mpeg"/>
-<guid isPermaLink="false">signal-november-2-apple-record-quarter-2026-11-03</guid>
-<itunes:duration>26:21</itunes:duration>
 <itunes:explicit>no</itunes:explicit>
 </item>
 </channel>
