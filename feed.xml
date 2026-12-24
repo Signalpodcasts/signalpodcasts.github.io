@@ -13,6 +13,14 @@
 <itunes:explicit>no</itunes:explicit>
 <itunes:type>episodic</itunes:type>
 <item>
+<title>December 23: The Double Catch, a Calculator That Talks, and Honest Toggles</title>
+<description>SpaceX catches both halves of Starship, Fortnite drops Murder Drones and Teen Titans, the FTC sues Roblox, hackers claim Apple blueprints, and a grumpy chatbot lives in a calculator.</description>
+<pubDate>Thu, 24 Dec 2026 01:05:00 +0000</pubDate>
+<enclosure url="https://signalpodcasts.github.io/audio/december-23-double-catch-2026-12-24.mp3" type="audio/mpeg"/>
+<guid isPermaLink="false">signal-december-23-double-catch-2026-12-24</guid>
+<itunes:duration>32:10</itunes:duration>
+<itunes:explicit>no</itunes:explicit>
+</item><item>
 <title>December 22: Xbox Locked Out, Zelda Lives, and Your Agent Has Friends</title>
 <description>Xbox sign-in dies for six hours, Nintendo shows live-action Hyrule, Apple rushes an emergency patch, and Muse Network lets agents talk to each other.</description>
 <pubDate>Wed, 23 Dec 2026 01:09:04 +0000</pubDate>
@@ -323,14 +331,6 @@
 <enclosure url="https://signalpodcasts.github.io/audio/november-4-openai-garlic-gambit-2026-11-05.mp3" type="audio/mpeg"/>
 <guid isPermaLink="false">signal-november-4-openai-garlic-gambit-2026-11-05</guid>
 <itunes:duration>25:47</itunes:duration>
-<itunes:explicit>no</itunes:explicit>
-</item><item>
-<title>November 3: The Foldable Famine</title>
-<description>Apple&#x27;s rushed iPhone Duo launch leaves buyers facing eighty-nine-day waits, Zelda&#x27;s Ocarina of Time remake leaks early, and Sam Altman teases the next GPT.</description>
-<pubDate>Wed, 04 Nov 2026 02:55:45 +0000</pubDate>
-<enclosure url="https://signalpodcasts.github.io/audio/november-3-iphone-duo-shortage-2026-11-04.mp3" type="audio/mpeg"/>
-<guid isPermaLink="false">signal-november-3-iphone-duo-shortage-2026-11-04</guid>
-<itunes:duration>27:06</itunes:duration>
 <itunes:explicit>no</itunes:explicit>
 </item>
 </channel>
