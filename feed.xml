@@ -13,6 +13,14 @@
 <itunes:explicit>no</itunes:explicit>
 <itunes:type>episodic</itunes:type>
 <item>
+<title>December 25: The Car That Delivered Itself</title>
+<description>Tesla&#x27;s first private Cybercab drives itself home, Apple&#x27;s Christmas Day patch deadline, Europe orders TikTok to kill infinite scroll, and Tanker day in Winterfest.</description>
+<pubDate>Sat, 26 Dec 2026 01:06:00 +0000</pubDate>
+<enclosure url="https://signalpodcasts.github.io/audio/december-25-car-delivered-itself-2026-12-26.mp3" type="audio/mpeg"/>
+<guid isPermaLink="false">signal-december-25-car-delivered-itself-2026-12-26</guid>
+<itunes:duration>34:00</itunes:duration>
+<itunes:explicit>no</itunes:explicit>
+</item><item>
 <title>December 24: Glasses Banned, a Brain in a Backpack, and Titans at Seven</title>
 <description>Meta glasses banned in the Netherlands, a tiny local AI brain for MacBook Air, ChatGPT learns sound, and Fortnite&#x27;s Christmas Eve drop.</description>
 <pubDate>Fri, 25 Dec 2026 01:05:01 +0000</pubDate>
@@ -323,14 +331,6 @@
 <enclosure url="https://signalpodcasts.github.io/audio/november-6-first-touch-mac-launch-day-2026-11-07.mp3" type="audio/mpeg"/>
 <guid isPermaLink="false">signal-november-6-first-touch-mac-launch-day-2026-11-07</guid>
 <itunes:duration>25:31</itunes:duration>
-<itunes:explicit>no</itunes:explicit>
-</item><item>
-<title>November 5: Zelda&#x27;s Launch Day</title>
-<description>Ocarina of Time remake launches with a 96 on Metacritic, Apple&#x27;s first touchscreen Mac arrives tomorrow, and Fortnite Crew trades its monthly skins for more V-Bucks.</description>
-<pubDate>Fri, 06 Nov 2026 02:21:36 +0000</pubDate>
-<enclosure url="https://signalpodcasts.github.io/audio/november-5-zelda-ocarina-remake-launch-day-2026-11-06.mp3" type="audio/mpeg"/>
-<guid isPermaLink="false">signal-november-5-zelda-ocarina-remake-launch-day-2026-11-06</guid>
-<itunes:duration>27:00</itunes:duration>
 <itunes:explicit>no</itunes:explicit>
 </item>
 </channel>
