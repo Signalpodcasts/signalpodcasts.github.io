@@ -13,6 +13,14 @@
 <itunes:explicit>no</itunes:explicit>
 <itunes:type>episodic</itunes:type>
 <item>
+<title>December 26: Your Photos Library Might Flip Upside Down</title>
+<description>Apple tests flipping Photos newest-first, faster security patches as AI finds flaws, CES robots preview, and Fortnite double XP day.</description>
+<pubDate>Sun, 27 Dec 2026 01:05:56 +0000</pubDate>
+<enclosure url="https://signalpodcasts.github.io/audio/december-26-photos-flip-2026-12-27.mp3" type="audio/mpeg"/>
+<guid isPermaLink="false">signal-december-26-photos-flip-2026-12-27</guid>
+<itunes:duration>35:04</itunes:duration>
+<itunes:explicit>no</itunes:explicit>
+</item><item>
 <title>December 25: The Car That Delivered Itself</title>
 <description>Tesla&#x27;s first private Cybercab drives itself home, Apple&#x27;s Christmas Day patch deadline, Europe orders TikTok to kill infinite scroll, and Tanker day in Winterfest.</description>
 <pubDate>Sat, 26 Dec 2026 01:06:00 +0000</pubDate>
@@ -323,14 +331,6 @@
 <enclosure url="https://signalpodcasts.github.io/audio/november-7-apple-siri-goes-gemini-2026-11-08.mp3" type="audio/mpeg"/>
 <guid isPermaLink="false">signal-november-7-apple-siri-goes-gemini-2026-11-08</guid>
 <itunes:duration>24:08</itunes:duration>
-<itunes:explicit>no</itunes:explicit>
-</item><item>
-<title>November 6: The First Touch Mac Is Here</title>
-<description>Apple&#x27;s first touchscreen Mac hits stores with a dazzling OLED display, AI stocks take a beating, and Zelda scalpers flip cardboard boxes for a thousand dollars.</description>
-<pubDate>Sat, 07 Nov 2026 02:15:12 +0000</pubDate>
-<enclosure url="https://signalpodcasts.github.io/audio/november-6-first-touch-mac-launch-day-2026-11-07.mp3" type="audio/mpeg"/>
-<guid isPermaLink="false">signal-november-6-first-touch-mac-launch-day-2026-11-07</guid>
-<itunes:duration>25:31</itunes:duration>
 <itunes:explicit>no</itunes:explicit>
 </item>
 </channel>
