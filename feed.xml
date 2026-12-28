@@ -13,6 +13,14 @@
 <itunes:explicit>no</itunes:explicit>
 <itunes:type>episodic</itunes:type>
 <item>
+<title>December 27: A City in Twenty Minutes</title>
+<description>An A I ports a classic city builder to iPad in twenty minutes, Google fences Gemini off from breaking codes, Sauron heads to Fortnite, and Apple eyes a thousand-dollar robot arm.</description>
+<pubDate>Mon, 28 Dec 2026 01:06:04 +0000</pubDate>
+<enclosure url="https://signalpodcasts.github.io/audio/december-27-city-twenty-minutes-2026-12-28.mp3" type="audio/mpeg"/>
+<guid isPermaLink="false">signal-december-27-city-twenty-minutes-2026-12-28</guid>
+<itunes:duration>33:58</itunes:duration>
+<itunes:explicit>no</itunes:explicit>
+</item><item>
 <title>December 26: Your Photos Library Might Flip Upside Down</title>
 <description>Apple tests flipping Photos newest-first, faster security patches as AI finds flaws, CES robots preview, and Fortnite double XP day.</description>
 <pubDate>Sun, 27 Dec 2026 01:05:56 +0000</pubDate>
@@ -323,14 +331,6 @@
 <enclosure url="https://signalpodcasts.github.io/audio/november-8-fortnite-week-two-lil-uzi-2026-11-09.mp3" type="audio/mpeg"/>
 <guid isPermaLink="false">signal-november-8-fortnite-week-two-lil-uzi-2026-11-09</guid>
 <itunes:duration>22:43</itunes:duration>
-<itunes:explicit>no</itunes:explicit>
-</item><item>
-<title>November 7: Siri Goes Gemini</title>
-<description>Apple hands Siri&#x27;s brain to Google Gemini, OpenAI banks eleven billion dollars at a one point two five trillion dollar valuation, and Zoro and Sanji finally land in Fortnite.</description>
-<pubDate>Sun, 08 Nov 2026 02:15:39 +0000</pubDate>
-<enclosure url="https://signalpodcasts.github.io/audio/november-7-apple-siri-goes-gemini-2026-11-08.mp3" type="audio/mpeg"/>
-<guid isPermaLink="false">signal-november-7-apple-siri-goes-gemini-2026-11-08</guid>
-<itunes:duration>24:08</itunes:duration>
 <itunes:explicit>no</itunes:explicit>
 </item>
 </channel>
